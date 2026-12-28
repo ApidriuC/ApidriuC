@@ -2,7 +2,7 @@
 <a href="https://apidriuc.github.io/#skills-me"><picture>
 <source media="(max-width: 1099px)" srcset="assets/pila-celular.svg" width="360">
 <source media="(prefers-color-scheme: dark)" srcset="assets/pila-noche.svg">
-<img src="assets/pila-dia.svg" width="846" alt="Full stack, literal. Soy Andrés Londoño, desarrollador en Bucaramanga, Colombia. Este es mi stack en capas. Interfaz: React, Angular, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind, Bootstrap y jQuery. API: C#, .NET, NestJS, Node.js, Java y Python. Datos: SQL Server, Oracle, PostgreSQL y MySQL. Nube: AWS, Azure, Docker y Terraform. La seguridad cruza todas las capas: OWASP, Veracode y una especialización en curso.">
+<img src="assets/pila-dia.svg" width="846" alt="Full stack, literal. Soy Andrés Londoño, desarrollador en Bucaramanga, Colombia. Este es mi stack en capas. Interfaz: React, React Native, Expo, Angular, Next.js, Bootstrap, TypeScript, JavaScript, jQuery, HTML, CSS y Tailwind. API: C#, .NET, NestJS, Node.js, Java y Python. Datos: SQL Server, Oracle, MySQL, PostgreSQL y Supabase. Nube: AWS, Azure, Docker y Terraform. La seguridad cruza todas las capas: OWASP, Veracode y una especialización en curso.">
 </picture></a>
 </p>
 
@@ -23,6 +23,14 @@ Cada uno está parado sobre las capas que usa.
 <source media="(max-width: 1099px)" srcset="assets/laboratorio-celular.svg" width="360">
 <source media="(prefers-color-scheme: dark)" srcset="assets/laboratorio-noche.svg">
 <img src="assets/laboratorio-dia.svg" width="846" alt="LLM Agent Lab, mi proyecto de grado. Construí un agente de IA vulnerable a propósito, hice 1.650 corridas y medí qué defensas sirven de verdad. Los ataques que funcionaron bajaron de 40,8 % sin defensas a 17,1 % con la mejor defensa. Usa Python, Ollama y el OWASP Top 10 para LLM. Ver el código.">
+</picture></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/ApidriuC/quenido"><picture>
+<source media="(max-width: 1099px)" srcset="assets/quenido-celular.svg" width="360">
+<source media="(prefers-color-scheme: dark)" srcset="assets/quenido-noche.svg">
+<img src="assets/quenido-dia.svg" width="846" alt="Quenido, una app para parejas: la plata, las fechas y los planes de los dos, en un solo nido. Las pruebas intentan colarse en otros nidos, y no pueden. Usa las cinco capas: seguridad, interfaz, API, datos y nube. React Native, Expo, Supabase y PostgreSQL. Ver el código.">
 </picture></a>
 </p>
 
