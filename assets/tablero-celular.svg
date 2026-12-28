@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 392" role="img" aria-labelledby="t">
+<title id="t">Tablero de salidas con la trayectoria de Andrés Londoño</title>
+<style>
+  text { font-family:'Helvetica Neue',Helvetica,Arial,sans-serif; fill:#9aa7b5; }
+  .f { font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace; font-weight:600; text-anchor:middle; fill:#f2f5f8; }
+  .ida, .vuelta { transform-box:fill-box; transform-origin:center; animation:ida 9s infinite; }
+  .vuelta { animation-name:vuelta; transform:scaleY(0); }
+  .luego { animation-delay:.4s; }
+  @keyframes ida { 0%, 48%, 99%, 100% { transform:scaleY(1); } 50%, 97% { transform:scaleY(0); } }
+  @keyframes vuelta { 0%, 50%, 97%, 100% { transform:scaleY(0); } 52%, 95% { transform:scaleY(1); } }
+  @media (prefers-reduced-motion: reduce) { .ida, .vuelta { animation:none; } }
+</style>
+<pattern id="p" x="16.65" y="18" width="12.1" height="62" patternUnits="userSpaceOnUse"><rect x=".5" width="11.1" height="27" rx="2" fill="#202b38"/></pattern><pattern id="q" y="18" width="12.1" height="62" patternUnits="userSpaceOnUse"><rect y="13.0" width="12.1" height="1" fill="#10161f" fill-opacity=".38"/></pattern>
+<rect x=".75" y=".75" width="358.5" height="390.5" rx="13.5" fill="#10161f" stroke="#2b3644" stroke-width="1.5"/>
+<rect x="16.65" y="18" width="326.7" height="372" fill="url(#p)"/>
+<text class="f" x="22.7 34.8 46.9 59 71.1 83.2 95.3 107.4 119.5 131.6 143.7 155.8 167.9 180 192.1 204.2 216.3 228.4 240.5 252.6 264.7 276.8 288.9 301" y="37.1" style="font-size:16px">DESARROLLADOR FULL STACK</text>
+<text x="17.2" y="63" style="font-size:13.5px">2025 · I.A.S Software</text><text x="342.9" y="63" text-anchor="end" style="font-size:13.5px;font-weight:700;fill:#16b897">En marcha</text>
+<text class="f" x="22.7 34.8 46.9 59 71.1 83.2 95.3 107.4 119.5 131.6 143.7 155.8 167.9 180 192.1 204.2 216.3 228.4 240.5 252.6 264.7 276.8 288.9 301 313.1 325.2" y="99.1" style="font-size:16px">ESP. SEGURIDAD INFORMÁTICA</text>
+<text x="17.2" y="125" style="font-size:13.5px">Universidad Pontificia Bolivariana</text><text x="342.9" y="125" text-anchor="end" style="font-size:13.5px;font-weight:700;fill:#f4c430">En obra</text>
+<text class="f" x="22.7 34.8 46.9 59 71.1 83.2 95.3 107.4 119.5 131.6 143.7 155.8 167.9 180 192.1 204.2 216.3 228.4 240.5 252.6 264.7 276.8" y="161.1" style="font-size:16px">AWS CLOUD PRACTITIONER</text>
+<text x="17.2" y="187" style="font-size:13.5px">Amazon Web Services</text><text x="342.9" y="187" text-anchor="end" style="font-size:13.5px;font-weight:700;fill:#f4c430">En obra</text>
+<text class="f" x="22.7 34.8 46.9 59 71.1 83.2 95.3 107.4 119.5 131.6 143.7 155.8 167.9 180 192.1 204.2 216.3 228.4 240.5 252.6 264.7 276.8 288.9 301 313.1 325.2 337.3" y="223.1" style="font-size:16px">ING. SISTEMAS E INFORMÁTICA</text>
+<text x="17.2" y="249" style="font-size:13.5px">2023 · Universidad Pontificia Bolivariana</text><text x="342.9" y="249" text-anchor="end" style="font-size:13.5px;font-weight:700;fill:#9aa7b5">Llegó</text>
+<text class="f" x="22.7 34.8 46.9 59 71.1 83.2 95.3 107.4 119.5 131.6 143.7 155.8 167.9 180 192.1 204.2 216.3 228.4 240.5 252.6 264.7 276.8 288.9 301" y="285.1" style="font-size:16px">DESARROLLADOR FULL STACK</text>
+<text x="17.2" y="311" style="font-size:13.5px">2022 · Sistemas y Computadores S.A.</text><text x="342.9" y="311" text-anchor="end" style="font-size:13.5px;font-weight:700;fill:#9aa7b5">Llegó</text>
+<text class="f" x="22.7 34.8 46.9 59 71.1 83.2 95.3 107.4 119.5 131.6 143.7" y="347.1" style="font-size:16px">PRACTICANTE</text>
+<text x="17.2" y="373" style="font-size:13.5px">2022 · Sistemas y Computadores S.A.</text><text x="342.9" y="373" text-anchor="end" style="font-size:13.5px;font-weight:700;fill:#9aa7b5">Llegó</text>
+<rect x="16.65" y="18" width="326.7" height="342" fill="url(#q)"/>
+</svg>

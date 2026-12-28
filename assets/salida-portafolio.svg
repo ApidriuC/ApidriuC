@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 278 64" role="img" aria-labelledby="t">
+<title id="t">Salida A: Portafolio</title>
+<style>text { font-family:'Helvetica Neue',Helvetica,Arial,sans-serif; fill:#f2f5f8; }</style>
+<rect x=".75" y=".75" width="276.5" height="62.5" rx="9" fill="#10161f" stroke="#2b3644" stroke-width="1.5"/>
+<rect x="12" y="12" width="40" height="40" rx="6" fill="#f4c430"/>
+<text x="32" y="41.5" text-anchor="middle" style="font-size:27px;font-weight:700;fill:#0c1118">A</text>
+<text x="64" y="30" style="font-size:18px;font-weight:700">Portafolio</text>
+<text x="64" y="48.5" style="font-size:13px;fill:#9aa7b5">apidriuc.github.io</text>
+<path d="M245 41l16-16M248.5 24.5H261.5V37.5" fill="none" stroke="#f2f5f8" stroke-width="3.5"/>
+</svg>

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 846 520" role="img" aria-labelledby="t">
+<title id="t">Mapa de metro con los proyectos de Andrés Londoño</title>
+<style>
+  text { font-family:'Helvetica Neue',Helvetica,Arial,sans-serif; fill:#18212c; }
+  .titulo { font-size:32px; font-weight:700; letter-spacing:-.6px; }
+  .sub { font-size:15px; fill:#566270; }
+  .n { font-size:15px; font-weight:700; }
+  .d { font-size:13px; fill:#566270; }
+  .leyenda { font-size:13.5px; }
+  .geo { font-size:12px; font-style:italic; letter-spacing:.6px; }
+  .via { fill:none; stroke-width:10; }
+  .fin { stroke-linecap:round; }
+  .cambio { fill:#fff; stroke:#18212c; stroke-width:4; }
+  .parada { fill:#fff; }
+  .extremo { fill:#fff; stroke-width:4.5; }
+  .obra { fill:#f7f5f0; stroke-width:3.5; stroke-dasharray:4.2 2.1; }
+  .tren rect { fill:#fff; stroke:#18212c; stroke-width:1.5; }
+  @media (prefers-reduced-motion: reduce) { .tren { display:none; } }
+</style>
+<clipPath id="c"><rect width="846" height="520" rx="14"/></clipPath>
+<g clip-path="url(#c)">
+<rect width="846" height="520" fill="#f7f5f0"/>
+<path d="M115 540L115.0 278.0Q115 238 86.7 209.7L-30 93" fill="none" stroke="#cfe2f2" stroke-width="30"/>
+<text class="geo" style="fill:#2f6590" transform="translate(119 504) rotate(-90)">Río de Oro</text>
+<linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset=".2" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff"/></linearGradient><mask id="m"><rect width="846" height="520" fill="url(#g)"/></mask>
+<g mask="url(#m)" fill="none" stroke="#dfe3d2" stroke-width="1.6"><path d="M696 530C724 440 772 372 742 300S812 170 770 80"/><path d="M719 530C745 440 787 372 761 300S825 170 789 80"/><path d="M742 530C766 440 802 372 780 300S838 170 808 80"/><path d="M765 530C787 440 817 372 799 300S851 170 827 80"/><path d="M788 530C808 440 832 372 818 300S864 170 846 80"/><path d="M811 530C829 440 847 372 837 300S877 170 865 80"/><path d="M834 530C850 440 862 372 856 300S890 170 884 80"/></g>
+<text class="geo" style="fill:#56704c" x="826" y="504" text-anchor="end">Cerros Orientales</text>
+<path class="via" stroke="#12a588" d="M443 284V366"/>
+<path class="via" stroke="#12a588" stroke-dasharray="14 6" d="M443 372V466"/>
+<path class="via" stroke="#c93224" stroke-dasharray="4.2 4.2 4.2 4.2 4.2 4.2 4.2 12.6 12.6 4.2 12.6 4.2 12.6 12.6 4.2 4.2 12.6 4.2 4.2 4.2 4.2 12.6 4.2 4.2 12.6 4195.8" d="M481.8 384H654"/>
+<path class="via fin" stroke="#c86be6" d="M162 164L182.0 164.0Q202 164 217.6 179.6L306.4 268.4Q322 284 337.6 299.6L402 364"/>
+<path class="via fin" stroke="#dca000" d="M672 204L672 384"/>
+<path class="via fin" stroke="#c93224" d="M784 204L784.0 292.0Q784 314 768.4 329.6L729.6 368.4Q714 384 693.0 384.0L672 384"/>
+<path class="via fin" stroke="#1d5bd8" d="M56 384L178.0 384.0Q200 384 215.6 368.4L284.4 299.6Q300 284 322.0 284.0L548.0 284.0Q570 284 585.6 268.4L634.4 219.6Q650 204 672.0 204.0L784 204"/>
+<g class="tren"><rect x="-10" y="-3.5" width="20" height="7" rx="3.5"/><animateMotion dur="26s" begin="-3s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyPoints="0;1;0" keyTimes="0;.5;1" path="M56 384L178.0 384.0Q200 384 215.6 368.4L284.4 299.6Q300 284 322.0 284.0L548.0 284.0Q570 284 585.6 268.4L634.4 219.6Q650 204 672.0 204.0L784 204"/></g>
+<g class="tren"><rect x="-10" y="-3.5" width="20" height="7" rx="3.5"/><animateMotion dur="15s" begin="-2s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyPoints="0;1;0" keyTimes="0;.5;1" path="M162 164L182.0 164.0Q202 164 217.6 179.6L306.4 268.4Q322 284 337.6 299.6L402 364"/></g>
+<g class="tren"><rect x="-10" y="-3.5" width="20" height="7" rx="3.5"/><animateMotion dur="11s" begin="-4s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyPoints="0;1;0" keyTimes="0;.5;1" path="M672 204L672 384"/></g>
+<g class="tren"><rect x="-10" y="-3.5" width="20" height="7" rx="3.5"/><animateMotion dur="13s" begin="-5s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyPoints="0;1;0" keyTimes="0;.5;1" path="M784 204L784.0 292.0Q784 314 768.4 329.6L729.6 368.4Q714 384 693.0 384.0L672 384"/></g>
+<rect x="238.8" y="325" width="22.3" height="18" rx="9" fill="#1d5bd8" stroke="#f7f5f0" stroke-width="3"/><text x="250.0" y="337.4" text-anchor="middle" style="font-size:9.4px;font-weight:700;fill:#ffffff">TS</text>
+<rect x="235.8" y="200" width="22.3" height="18" rx="9" fill="#c86be6" stroke="#f7f5f0" stroke-width="3"/><text x="247.0" y="212.4" text-anchor="middle" style="font-size:9.4px;font-weight:700;fill:#0c1118">C#</text>
+<rect x="660.6" y="285" width="22.9" height="18" rx="9" fill="#dca000" stroke="#f7f5f0" stroke-width="3"/><text x="672.0" y="297.4" text-anchor="middle" style="font-size:9.4px;font-weight:700;fill:#0c1118">PY</text>
+<rect x="768.9" y="263" width="30.2" height="18" rx="9" fill="#c93224" stroke="#f7f5f0" stroke-width="3"/><text x="784.0" y="275.4" text-anchor="middle" style="font-size:9.4px;font-weight:700;fill:#ffffff">SEG</text>
+<rect x="426.9" y="341" width="32.2" height="18" rx="9" fill="#12a588" stroke="#f7f5f0" stroke-width="3"/><text x="443.0" y="353.4" text-anchor="middle" style="font-size:9.4px;font-weight:700;fill:#0c1118">AWS</text>
+<circle class="parada" cx="172" cy="384" r="3.4"/>
+<circle class="parada" cx="527" cy="284" r="3.4"/>
+<circle class="extremo" cx="56" cy="384" r="7" stroke="#1d5bd8"/>
+<circle class="extremo" cx="162" cy="164" r="7" stroke="#c86be6"/>
+<circle class="extremo" cx="402" cy="364" r="7" stroke="#c86be6"/>
+<circle class="cambio" cx="322" cy="284" r="10.5"/>
+<circle class="cambio" cx="443" cy="284" r="10.5"/>
+<circle class="cambio" cx="672" cy="204" r="10.5"/>
+<circle class="cambio" cx="784" cy="204" r="10.5"/>
+<circle class="cambio" cx="672" cy="384" r="10.5"/>
+<circle class="obra" cx="443" cy="484" r="8" stroke="#12a588"/>
+<circle class="obra" cx="467" cy="384" r="8" stroke="#c93224"/>
+<path d="M20 326h84a6 6 0 0 1 6 6v14a6 6 0 0 1-6 6H63l-7 8-7-8H20a6 6 0 0 1-6-6v-14a6 6 0 0 1 6-6z" fill="#18212c"/><text x="62" y="343.5" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#ffffff">Estás aquí</text>
+<text class="n" x="56" y="412" text-anchor="middle">Este perfil</text>
+<text class="n" x="172" y="412" text-anchor="middle">Portafolio</text><text class="d" x="172" y="428.5" text-anchor="middle">mi sitio web</text>
+<text class="n" x="153" y="136">Batería de Periféricos</text><text class="d" x="153" y="152.5">en la barra de Windows</text>
+<text class="n" x="411" y="394" text-anchor="end">Limpiador de Disco</text><text class="d" x="411" y="410.5" text-anchor="end">libera espacio en Windows</text>
+<text class="n" x="336" y="250">Control Studio</text><text class="d" x="336" y="266.5">control de PS5</text>
+<text class="n" x="459" y="310">Payment Checkout</text><text class="d" x="459" y="326.5">pagos con tarjeta</text>
+<text class="n" x="468" y="250">Stream For Labs</text><text class="d" x="468" y="266.5">archivos y video</text>
+<text class="n" x="672" y="168" text-anchor="middle">MercAnalyzer</text><text class="d" x="672" y="184.5" text-anchor="middle">compara precios</text>
+<text class="n" x="784" y="168" text-anchor="middle">SyCaptcha</text><text class="d" x="784" y="184.5" text-anchor="middle">captcha propio</text>
+<text class="n" x="664" y="412">LLM Agent Lab</text><text class="d" x="664" y="428.5">ataques a agentes de IA</text>
+<text class="n" x="459" y="482">AWS Cloud Practitioner</text><text class="d" x="459" y="498.5">certificación en obra</text>
+<text class="n" x="459" y="412">Especialización en</text><text class="n" x="459" y="429">Seguridad Informática</text><text class="d" x="459" y="445.5">posgrado en obra</text>
+<text class="titulo" x="30" y="52">Andrés Londoño</text><text class="sub" x="31" y="78">Desarrollador Full Stack · Bucaramanga, Colombia</text>
+<rect x="468.0" y="30" width="24.8" height="20" rx="10" fill="#1d5bd8"/><text x="480.4" y="43.7" text-anchor="middle" style="font-size:10.4px;font-weight:700;fill:#ffffff">TS</text><text class="leyenda" x="500" y="44.7">TypeScript y JavaScript</text>
+<rect x="468.0" y="58" width="24.8" height="20" rx="10" fill="#c86be6"/><text x="480.4" y="71.7" text-anchor="middle" style="font-size:10.4px;font-weight:700;fill:#0c1118">C#</text><text class="leyenda" x="500" y="72.7">C# y .NET</text>
+<rect x="468.0" y="86" width="25.4" height="20" rx="10" fill="#dca000"/><text x="480.7" y="99.7" text-anchor="middle" style="font-size:10.4px;font-weight:700;fill:#0c1118">PY</text><text class="leyenda" x="500" y="100.7">Python</text>
+<rect x="674.0" y="30" width="35.7" height="20" rx="10" fill="#12a588"/><text x="691.9" y="43.7" text-anchor="middle" style="font-size:10.4px;font-weight:700;fill:#0c1118">AWS</text><text class="leyenda" x="717" y="44.7">AWS y Terraform</text>
+<rect x="674.0" y="58" width="33.5" height="20" rx="10" fill="#c93224"/><text x="690.8" y="71.7" text-anchor="middle" style="font-size:10.4px;font-weight:700;fill:#ffffff">SEG</text><text class="leyenda" x="717" y="72.7">Seguridad</text>
+<path class="via" stroke="#566270" stroke-dasharray="7 4.5" d="M674 96h34"/><text class="leyenda" x="717" y="100.7">En obra</text>
+</g>
+<rect x=".75" y=".75" width="844.5" height="518.5" rx="13.5" fill="none" stroke="#d9d4c7" stroke-width="1.5"/>
+</svg>
