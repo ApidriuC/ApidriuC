@@ -38,7 +38,7 @@ Cada uno está parado sobre las capas que usa.
 <a href="https://github.com/ApidriuC/jaque-al-vacio"><picture>
 <source media="(max-width: 1099px)" srcset="assets/ajedrez-celular.svg" width="360">
 <source media="(prefers-color-scheme: dark)" srcset="assets/ajedrez-noche.svg">
-<img src="assets/ajedrez-dia.svg" width="846" alt="Jaque al Vacío, ajedrez en 3D. Cada mate te sube un tramo de la montaña y cada error rompe la roca que pisas. Son diez niveles hasta la cima, a 4.810 metros. Todo lo que ves y oyes nace del código. Usa Three.js, TypeScript y Web Audio. Ver el código.">
+<img src="assets/ajedrez-dia.svg" width="846" alt="Jaque al Vacío, ajedrez en 3D. Cada mate te sube un tramo de la montaña y cada error rompe la roca que pisas. Son diez niveles hasta la cima, a 4.810 metros. Todo lo que ves y oyes nace del código. También puedes retar a otra persona en línea, con solo un enlace. Usa Three.js, TypeScript y Cloudflare. Ver el código.">
 </picture></a>
 </p>
 
