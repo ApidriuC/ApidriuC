@@ -35,20 +35,20 @@ Cada uno está parado sobre las capas que usa.
 </p>
 
 <p align="center">
+<a href="https://github.com/ApidriuC/jaque-al-vacio"><picture>
+<source media="(max-width: 1099px)" srcset="assets/ajedrez-celular.svg" width="360">
+<source media="(prefers-color-scheme: dark)" srcset="assets/ajedrez-noche.svg">
+<img src="assets/ajedrez-dia.svg" width="846" alt="Jaque al Vacío, ajedrez en 3D. Cada mate te sube un tramo de la montaña y cada error rompe la roca que pisas. Son diez niveles hasta la cima, a 4.810 metros. Todo lo que ves y oyes nace del código. Usa Three.js, TypeScript y Web Audio. Ver el código.">
+</picture></a>
+</p>
+
+<p align="center">
 <a href="https://edeskprisma.syc.com.co/NoClient.html"><picture><source media="(max-width: 620px), (min-width: 768px) and (max-width: 911px)" srcset="assets/prisma-noche.svg" width="360"><source media="(max-width: 1099px)" srcset="assets/prisma-noche.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/prisma-noche.svg"><img src="assets/prisma-dia.svg" width="278" alt="EDESK Prisma: impuestos y trámites de los contribuyentes, en un solo lugar. C#, .NET Framework y JavaScript. Abrir el sitio."></picture></a>
 <a href="https://apidriuc.github.io/#projects-me"><picture><source media="(max-width: 620px), (min-width: 768px) and (max-width: 911px)" srcset="assets/dispensador-noche.svg" width="360"><source media="(max-width: 1099px)" srcset="assets/dispensador-noche.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/dispensador-noche.svg"><img src="assets/dispensador-dia.svg" width="278" alt="Dispensador: registro y dispensación para Casa del Libro Total. C#, .NET Framework y JavaScript. El código es privado."></picture></a>
 <a href="https://github.com/ApidriuC/SyCaptcha.Client"><picture><source media="(max-width: 620px), (min-width: 768px) and (max-width: 911px)" srcset="assets/sycaptcha-noche.svg" width="360"><source media="(max-width: 1099px)" srcset="assets/sycaptcha-noche.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/sycaptcha-noche.svg"><img src="assets/sycaptcha-dia.svg" width="278" alt="SyCaptcha: un captcha propio que también revisa cómo se mueve el mouse. React, TypeScript y C#. Ver el código."></picture></a>
 <a href="https://github.com/ApidriuC/payment-checkout"><picture><source media="(max-width: 620px), (min-width: 768px) and (max-width: 911px)" srcset="assets/checkout-noche.svg" width="360"><source media="(max-width: 1099px)" srcset="assets/checkout-noche.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/checkout-noche.svg"><img src="assets/checkout-dia.svg" width="278" alt="Payment Checkout: un pago con tarjeta. Si falla, las unidades vuelven al inventario. React, NestJS, PostgreSQL y AWS. Ver el código."></picture></a>
 <a href="https://github.com/ApidriuC/MercAnalyzer.Client"><picture><source media="(max-width: 620px), (min-width: 768px) and (max-width: 911px)" srcset="assets/mercanalyzer-noche.svg" width="360"><source media="(max-width: 1099px)" srcset="assets/mercanalyzer-noche.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/mercanalyzer-noche.svg"><img src="assets/mercanalyzer-dia.svg" width="278" alt="MercAnalyzer: compara precios de Mercado Libre con datos recogidos por scraping. React, Next.js, Python y SQL Server. Ver el código."></picture></a>
 <a href="https://github.com/ApidriuC/Proyecto_Integrador_Stream_For_Labs"><picture><source media="(max-width: 620px), (min-width: 768px) and (max-width: 911px)" srcset="assets/streamlabs-noche.svg" width="360"><source media="(max-width: 1099px)" srcset="assets/streamlabs-noche.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/streamlabs-noche.svg"><img src="assets/streamlabs-dia.svg" width="278" alt="Stream For Labs: archivos, fotos y video en microservicios. Lo hicimos en equipo en la UPB. React, Node.js y MongoDB. Ver el código."></picture></a>
-</p>
-
-<p align="center">
-<a href="https://github.com/ApidriuC/jaque-al-vacio"><picture>
-<source media="(max-width: 1099px)" srcset="assets/ajedrez-celular.svg" width="360">
-<source media="(prefers-color-scheme: dark)" srcset="assets/ajedrez-noche.svg">
-<img src="assets/ajedrez-dia.svg" width="846" alt="Jaque al Vacío, ajedrez en 3D. Cada mate te sube un tramo de la montaña y cada error rompe la roca que pisas. Son diez niveles hasta la cima, a 4.810 metros. Todo lo que ves y oyes nace del código. Usa Three.js, TypeScript y Web Audio. Ver el código.">
-</picture></a>
 </p>
 
 Lo que hago en mi trabajo actual es privado, así que no aparece aquí.
