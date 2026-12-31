@@ -27,27 +27,10 @@ Cada uno está parado sobre las capas que usa.
 </p>
 
 <p align="center">
-<a href="https://github.com/ApidriuC/quenido"><picture>
-<source media="(max-width: 1099px)" srcset="assets/quenido-celular.svg" width="360">
-<source media="(prefers-color-scheme: dark)" srcset="assets/quenido-noche.svg">
-<img src="assets/quenido-dia.svg" width="846" alt="Quenido, una app para parejas: la plata, las fechas y los planes de los dos, en un solo nido. Las pruebas intentan colarse en otros nidos, y no pueden. Usa las cinco capas: seguridad, interfaz, API, datos y nube. React Native, Expo, Supabase y PostgreSQL. Ver el código.">
-</picture></a>
-</p>
-
-<p align="center">
-<a href="https://github.com/ApidriuC/jaque-al-vacio"><picture>
-<source media="(max-width: 1099px)" srcset="assets/ajedrez-celular.svg" width="360">
-<source media="(prefers-color-scheme: dark)" srcset="assets/ajedrez-noche.svg">
-<img src="assets/ajedrez-dia.svg" width="846" alt="Jaque al Vacío, ajedrez en 3D. Cada mate te sube un tramo de la montaña y cada error rompe la roca que pisas. Son diez niveles hasta la cima, a 4.810 metros. Todo lo que ves y oyes nace del código. También puedes retar a otra persona en línea, con solo un enlace. Usa Three.js, TypeScript y Cloudflare. Ver el código.">
-</picture></a>
-</p>
-
-<p align="center">
-<a href="https://github.com/ApidriuC/escapp"><picture>
-<source media="(max-width: 1099px)" srcset="assets/escapp-celular.svg" width="360">
-<source media="(prefers-color-scheme: dark)" srcset="assets/escapp-noche.svg">
-<img src="assets/escapp-dia.svg" width="846" alt="EscApp, parkour en 3D. Son las cinco y un programador huye por las azoteas mientras media oficina lo persigue. Son tres niveles para escapar. Todo nace del código, y un piloto automático prueba cada nivel. Usa Three.js, TypeScript y Web Audio. Ver el código.">
-</picture></a>
+<a href="https://github.com/ApidriuC/quenido"><picture><source media="(max-width: 1099px)" srcset="assets/quenido-celular.svg" width="360"><source media="(prefers-color-scheme: dark)" srcset="assets/quenido-noche.svg"><img src="assets/quenido-dia.svg" width="49.5%" alt="Quenido, una app para parejas: la plata, las fechas y los planes de los dos, en un solo nido. Las pruebas intentan colarse en otros nidos, y no pueden. Usa las cinco capas: seguridad, interfaz, API, datos y nube. React Native, Expo, Supabase y PostgreSQL. Ver el código."></picture></a>
+<a href="https://github.com/ApidriuC/jaque-al-vacio"><picture><source media="(max-width: 1099px)" srcset="assets/ajedrez-celular.svg" width="360"><source media="(prefers-color-scheme: dark)" srcset="assets/ajedrez-noche.svg"><img src="assets/ajedrez-dia.svg" width="49.5%" alt="Jaque al Vacío, ajedrez en 3D. Cada mate te sube un tramo de la montaña y cada error rompe la roca que pisas. Son diez niveles hasta la cima, a 4.810 metros. Todo lo que ves y oyes nace del código. También puedes retar a otra persona en línea, con solo un enlace. Usa Three.js, TypeScript y Cloudflare. Ver el código."></picture></a>
+<a href="https://github.com/ApidriuC/escapp"><picture><source media="(max-width: 1099px)" srcset="assets/escapp-celular.svg" width="360"><source media="(prefers-color-scheme: dark)" srcset="assets/escapp-noche.svg"><img src="assets/escapp-dia.svg" width="49.5%" alt="EscApp, parkour en 3D. Son las cinco y un programador huye por las azoteas mientras media oficina lo persigue. Son tres niveles para escapar. Todo nace del código, y un piloto automático prueba cada nivel. Usa Three.js, TypeScript y Web Audio. Ver el código."></picture></a>
+<a href="https://github.com/ApidriuC/enrabichados"><picture><source media="(max-width: 1099px)" srcset="assets/enrabichados-celular.svg" width="360"><source media="(prefers-color-scheme: dark)" srcset="assets/enrabichados-noche.svg"><img src="assets/enrabichados-dia.svg" width="49.5%" alt="Enrabichados, peleas por turnos en línea. Hasta seis animales diminutos y furiosos se atacan con motosierras, lluvia de vacas y un hipopótamo atómico que se lleva medio mapa. Gana el último en pie. Usa JavaScript, Canvas y Cloudflare. Ver el código."></picture></a>
 </p>
 
 <p align="center">
